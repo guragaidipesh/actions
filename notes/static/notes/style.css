@@ -1,0 +1,30 @@
+table {
+  width: 80%;
+  border-collapse: collapse;
+}
+th,
+td {
+  border: 1px solid black;
+  padding: 10px;
+}
+.success {
+  color: green;
+  background-color: #d4edda;
+  border: 1px solid green;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  background-color: #f8d7da;
+  border: 1px solid red;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.errorlist {
+  color: red;
+  list-style: none;
+  padding: 0;
+}
